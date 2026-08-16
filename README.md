@@ -1,16 +1,40 @@
-# mobi_tax
+# MobiTax
 
-A new Flutter project.
+A mobile application for paying motor vehicle tax, built as a team project using the Flutter framework. The app lets users look up vehicle tax information and complete payments directly from their phone.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Motor vehicle tax lookup and payment flow
+- Cross-platform support (Android, iOS, and desktop targets via Flutter)
+- Structured backend logic for handling vehicle and payment data
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Framework:** Flutter
+- **Language:** Dart
+- **Platforms:** Android, iOS, Linux, macOS, Windows, Web
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+This project uses Flutter. To run it locally:
+
+```bash
+flutter pub get
+flutter run
+```
+
+Requires the Flutter SDK installed. See the [Flutter documentation](https://docs.flutter.dev/) for setup instructions if you do not have it yet.
+
+## Repository structure
+
+```
+├── android/     # Android platform files
+├── ios/         # iOS platform files
+├── lib/         # Application source code
+├── linux/       # Linux platform files
+├── macos/       # macOS platform files
+├── web/         # Web platform files
+├── windows/     # Windows platform files
+├── assets/      # App assets (images, icons, etc.)
+└── test/        # Tests
+```
