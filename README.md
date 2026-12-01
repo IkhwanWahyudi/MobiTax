@@ -24,7 +24,7 @@ Aplikasi mobile untuk pembayaran pajak kendaraan bermotor secara online, dibangu
 
 - **Framework:** Flutter
 - **Bahasa:** Dart
-- **Platform:** Android, iOS, Web, Windows, Linux, macOS
+- **Platform:** Android
 
 ## Instalasi
 
